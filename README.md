@@ -21,7 +21,7 @@
 ```yaml
 name: Arpit Kumar Prajapati
 role: DevOps | Cloud | Backend Engineer
-education: B.Tech Computer Science
+education: B.Tech in Computer Science
 institution: KIET Group of Institutions
 graduation: 2027
 
@@ -29,6 +29,7 @@ mission:
   - Build scalable cloud-native applications
   - Automate infrastructure and deployments
   - Design reliable production systems
+  - Improve application delivery through DevOps
 
 currently_exploring:
   - Advanced CI/CD
@@ -38,9 +39,13 @@ currently_exploring:
   - Monitoring and Observability
 ```
 
-I build applications, containerize them, automate their infrastructure, and deploy them using modern DevOps practices.
+I build applications, containerize them, provision their infrastructure and automate their deployment using modern DevOps practices.
 
-My goal is to work on systems that are **scalable, reliable, observable, and automated**.
+My goal is to build systems that are:
+
+```text
+SCALABLE • RELIABLE • OBSERVABLE • SECURE • AUTOMATED
+```
 
 ---
 
@@ -60,7 +65,7 @@ My goal is to work on systems that are **scalable, reliable, observable, and aut
 
 <br/><br/>
 
-### Tools
+### Tools & Automation
 
 <img src="https://skillicons.dev/icons?i=vscode,postman,bash,powershell,githubactions" />
 
@@ -72,6 +77,7 @@ My goal is to work on systems that are **scalable, reliable, observable, and aut
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <h2 align="center">🛍️ Calotes Vintage</h2>
@@ -87,16 +93,34 @@ A production-oriented full-stack e-commerce platform for curated vintage and pre
 
 ### Core Features
 
-* Secure authentication and Google OAuth
-* Product catalogue and category filtering
+* Secure credentials authentication
+* Google OAuth integration
+* Product catalogue and filtering
 * Cart and wishlist management
 * Razorpay payment integration
 * Order and inventory management
-* Protected admin dashboard
+* Protected administration dashboard
 * Cloudinary image uploads
 * Transactional email workflows
 * AI-powered outfit canvas
 * Responsive production storefront
+
+### Architecture
+
+```text
+Customer
+   │
+   ▼
+Next.js Storefront
+   │
+   ├── Authentication
+   ├── Cart and Wishlist
+   ├── Razorpay Checkout
+   └── Admin Dashboard
+   │
+   ▼
+MongoDB Database
+```
 
 ### Stack
 
@@ -111,40 +135,64 @@ Tailwind CSS Vercel
 
 <td width="50%" valign="top">
 
-<h2 align="center">🌙 Night Nova</h2>
+<h2 align="center">☸️ Cloud-Native Three-Tier Platform</h2>
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge\&logo=github)](https://github.com/ARPITPRAJAPATI/Night-Nova)
-[![Live](https://img.shields.io/badge/LIVE-APPLICATION-7C3AED?style=for-the-badge\&logo=vercel)](https://night-nova-aru.vercel.app/)
+[![Repository](https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge\&logo=github)](https://github.com/ARPITPRAJAPATI/three-tier-app-with-k8s)
+![Kubernetes](https://img.shields.io/badge/DEVOPS-KUBERNETES-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
 
 </div>
 
-A nightlife discovery and venue-booking platform for exploring clubs, lounges, cafés, rooftops, and live experiences.
+A production-style real-time chat application deployed using a complete three-tier Kubernetes architecture with automated CI/CD and persistent storage.
 
 ### Core Features
 
-* Venue discovery and advanced filtering
-* Detailed venue pages
-* Live occupancy indicators
-* User authentication
-* Venue booking system
-* Personal booking dashboard
-* Ratings and reviews
-* Administrative venue onboarding
-* Presigned image uploads
-* Animated dark-themed interface
+* Three-tier cloud-native architecture
+* Dockerized frontend and backend
+* Kubernetes Deployments and Services
+* NGINX Ingress traffic routing
+* MongoDB persistent storage
+* PersistentVolume and PersistentVolumeClaim
+* Kubernetes Secret management
+* Jenkins CI/CD pipeline
+* Internal service communication
+* Namespace-based isolation
+* Docker Compose for local deployment
+
+### Architecture
+
+```text
+User
+  │
+  ▼
+NGINX Ingress
+  │
+  ▼
+React Frontend
+  │
+  ▼
+Node.js Backend
+  │
+  ▼
+MongoDB
+  │
+  ▼
+Persistent Volume
+```
 
 ### Stack
 
 ```text
-React        Vite
-JavaScript   Tailwind CSS
-Framer Motion
-REST APIs    Vercel
+Docker       Kubernetes
+Jenkins      NGINX Ingress
+React        Node.js
+Express      MongoDB
+PV / PVC     Kubernetes Secrets
 ```
 
 </td>
+
 </tr>
 </table>
 
@@ -154,15 +202,67 @@ REST APIs    Vercel
 
 ```mermaid
 flowchart LR
-    A["Source Code"] --> B["GitHub"]
-    B --> C["CI/CD Pipeline"]
-    C --> D["Docker Image"]
-    D --> E["Container Registry"]
-    E --> F["Kubernetes"]
-    G["Terraform"] --> F
-    H["Ansible"] --> F
-    F --> I["Monitoring"]
+    Developer["Developer"] --> GitHub["GitHub Repository"]
+    GitHub --> Jenkins["Jenkins CI Pipeline"]
+    Jenkins --> Build["Build and Test"]
+    Build --> Docker["Docker Image"]
+    Docker --> Registry["Container Registry"]
+    Registry --> Kubernetes["Kubernetes Cluster"]
+    Terraform["Terraform"] --> Kubernetes
+    Ansible["Ansible"] --> Kubernetes
+    Kubernetes --> Monitoring["Prometheus and Grafana"]
 ```
+
+---
+
+## `> CLOUD.NATIVE.FLOW`
+
+```text
+Source Code
+    │
+    ▼
+Git and GitHub
+    │
+    ▼
+CI/CD Pipeline
+    │
+    ▼
+Docker Build
+    │
+    ▼
+Container Registry
+    │
+    ▼
+Kubernetes Deployment
+    │
+    ▼
+Ingress and Services
+    │
+    ▼
+Monitoring and Operations
+```
+
+---
+
+## `> DEVOPS.TOOLBOX`
+
+| Category                 | Technologies                       |
+| ------------------------ | ---------------------------------- |
+| Cloud                    | AWS EC2, VPC, IAM, S3, EKS         |
+| Containers               | Docker, Docker Compose             |
+| Orchestration            | Kubernetes, Minikube, Kind         |
+| Infrastructure as Code   | Terraform                          |
+| Configuration Management | Ansible                            |
+| CI/CD                    | Jenkins, GitHub Actions            |
+| Package Management       | Helm                               |
+| Networking               | NGINX Ingress, Kubernetes Services |
+| Operating Systems        | Linux, Ubuntu, Windows, WSL        |
+| Backend                  | Node.js, Express.js, Next.js       |
+| Databases                | MongoDB, MySQL                     |
+| Version Control          | Git and GitHub                     |
+| Scripting                | Bash, JavaScript, Python           |
+| Monitoring               | Prometheus and Grafana             |
+| GitOps                   | Argo CD                            |
 
 ---
 
@@ -170,11 +270,33 @@ flowchart LR
 
 ```bash
 $ building production-grade CI/CD pipelines
+
 $ provisioning AWS infrastructure with Terraform
+
 $ automating server configuration using Ansible
+
 $ deploying containerized applications on Kubernetes
+
+$ creating reusable Helm charts
+
 $ learning Prometheus, Grafana and Argo CD
+
 $ improving backend architecture and system design
+```
+
+---
+
+## `> ENGINEERING.FOCUS`
+
+```text
+01. Infrastructure Automation
+02. Container Orchestration
+03. Continuous Integration
+04. Continuous Deployment
+05. Cloud Infrastructure
+06. Backend Engineering
+07. Monitoring and Observability
+08. Production Reliability
 ```
 
 ---
@@ -191,7 +313,7 @@ $ improving backend architecture and system design
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ARPITPRAJAPATI&theme=tokyonight&hide_border=true&background=050816&ring=7C3AED&fire=00D9FF&currStreakLabel=00D9FF" />
+<img src="https://streak-stats.demolab.com?user=ARPITPRAJAPATI&theme=tokyonight&hide_border=true&background=050816&ring=7C3AED&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" />
 
 </div>
 
@@ -202,6 +324,54 @@ $ improving backend architecture and system design
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ARPITPRAJAPATI&bg_color=050816&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## `> LEARNING.ROADMAP`
+
+```text
+COMPLETED / PRACTISED
+├── Linux
+├── Git and GitHub
+├── Docker
+├── Jenkins
+├── Kubernetes
+├── Terraform
+├── Ansible
+├── AWS Fundamentals
+├── Helm
+└── Node.js Backend
+
+CURRENTLY IMPROVING
+├── Advanced CI/CD
+├── GitHub Actions
+├── AWS Architecture
+├── Kubernetes Production Practices
+├── Prometheus and Grafana
+├── Argo CD
+└── Backend System Design
+
+NEXT
+├── GitOps Workflows
+├── DevSecOps
+├── Kubernetes Security
+├── High Availability
+├── Centralized Logging
+└── Site Reliability Engineering
+```
+
+---
+
+## `> OPEN.TO`
+
+<div align="center">
+
+![DevOps](https://img.shields.io/badge/DEVOPS-INTERNSHIPS-7C3AED?style=for-the-badge)
+![Cloud](https://img.shields.io/badge/CLOUD-ENGINEERING-00D9FF?style=for-the-badge)
+![Backend](https://img.shields.io/badge/BACKEND-DEVELOPMENT-111827?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/OPEN_SOURCE-COLLABORATION-22C55E?style=for-the-badge)
 
 </div>
 
@@ -219,10 +389,6 @@ $ improving backend architecture and system design
   <img src="https://img.shields.io/badge/LINKEDIN-ARPIT_PRAJAPATI-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="mailto:YOUR_EMAIL_ADDRESS">
-  <img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
 </div>
 
 ---
@@ -230,8 +396,10 @@ $ improving backend architecture and system design
 <div align="center">
 
 ```text
-BUILD → BREAK → DEBUG → AUTOMATE → SCALE
+BUILD → BREAK → DEBUG → AUTOMATE → DEPLOY → MONITOR → SCALE
 ```
+
+### Thanks for visiting my profile.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:050816,50:7C3AED,100:00D9FF" width="100%" />
 
