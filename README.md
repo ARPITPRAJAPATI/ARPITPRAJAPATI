@@ -291,10 +291,10 @@ flowchart TB
 ## `07` — GITHUB.ANALYTICS
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ARPITPRAJAPATI&theme=tokyonight" width="100%" alt="GitHub Profile Summary" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ARPITPRAJAPATI&theme=tokyonight&v=20261219" width="100%" alt="GitHub Profile Summary" />
   <br/><br/>
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ARPITPRAJAPATI&theme=tokyonight" alt="GitHub Stats" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ARPITPRAJAPATI&theme=tokyonight" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ARPITPRAJAPATI&theme=tokyonight&v=20261219" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ARPITPRAJAPATI&theme=tokyonight&v=20261219" alt="Top Languages" />
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=ARPITPRAJAPATI&hide_border=true&background=050816&ring=818CF8&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8&v=20261219" alt="GitHub Streak" />
 </div>
